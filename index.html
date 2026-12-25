@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Udaan Fitness · Priya</title><link rel="stylesheet" href="/style.css"><link rel="stylesheet" href="/upgrade.css"><link rel="icon" href="data:,"></head>
+<body>
+<header><div class="wrap bar"><div class="logo"><svg width="34" height="34" viewBox="0 0 36 36" aria-hidden="true"><rect width="36" height="36" rx="11" fill="#163c32"/><path d="M6 10l6 16h5l-6-16zm9 0 5 14 9-14h-6l-2 5-1-5z" fill="#c6f47b"/></svg>Udaan <i>Fitness</i></div>
+<nav><button id="studio" class="on">Call studio</button><button id="history">Reception <span id="badge">0</span></button><button id="setup">Bolna setup</button></nav><div class="privacy"><b></b> Private demo</div></div></header>
+<main class="wrap">
+<section id="lab">
+<div class="title"><div><div class="eyebrow">Member care &nbsp; / &nbsp; Conversation testing</div><h1>Call studio</h1></div>
+<div class="seg"><button id="local" class="on">Interactive</button><button id="sim">Simulation</button><button id="cloud">Bolna voice</button></div></div>
+<div class="grid">
+<aside>
+<div class="voice"><div class="meta"><span class="dot"></span><span id="status">Ready</span><span id="timer">00:00</span></div>
+<div id="wave" aria-hidden="true"></div><h2>Priya</h2><div class="sub" id="provider">Rule-based practice · ₹0</div>
+<div class="controls"><button id="play" class="lime">Start practice</button><button id="read" title="Read replies aloud" aria-label="Read replies aloud" aria-pressed="false"></button></div>
+</div>
+<div class="card member"><label for="person" class="eyebrow">Fictional member</label><select id="person"></select><div id="profile"></div><div id="guard"></div><label for="scenario" class="eyebrow">Test scenario</label><select id="scenario"></select></div>
+</aside>
+<div class="card chat"><div class="chatTop"><h2>Conversation</h2><span id="stage">Standby</span></div>
+<div id="thread" role="log" aria-live="polite"></div>
+<div id="soundcheck" hidden><div class="actions"><select id="device" aria-label="Microphone"><option value="">Default microphone</option></select><button id="probe">Check mic</button><button id="mute" hidden>Mute mic</button></div><meter id="level" min="0" max="1" value="0" aria-label="Microphone test level"></meter><div class="small" role="status" id="inputState">Speak during the mic check. Audio stays here.</div></div>
+<div id="entry"><div class="small" id="hint">Start practice to reply as the member.</div><div id="chips"></div><div id="playback" class="actions" hidden><button id="pause">Pause</button><button id="takeover">Take over as client</button></div>
+<form id="compose"><input id="message" autocomplete="off" maxlength="450" placeholder="Type in English, Hindi or Hinglish…" aria-label="Your reply"><button type="button" id="mic" aria-label="Dictate reply" title="Dictate a reply"></button><button class="send" aria-label="Send reply" id="send"></button></form>
+</div><div id="recap" hidden></div></div>
+</div><div class="foot"><span>Fictional plans &amp; rates · No bookings or messages</span><span id="notice" role="status"></span></div>
+</section>
+<section id="desk" hidden><div class="title"><div><div class="eyebrow">Udaan Fitness &nbsp; / &nbsp; Private records</div><h1>Reception</h1></div><div class="actions"><button id="export">Export CSV</button><button id="reset">Reset demo</button></div></div>
+<div id="stats"></div><div id="log"></div></section>
+<section id="config" hidden><div class="title"><div><div class="eyebrow">Voice connection</div><h1>Bolna setup</h1></div></div>
+<div class="settings">
+<div class="card panel"><h2>Connect Priya’s microphone</h2><ul><li>Create your own test agent using the included prompt in <a href="https://platform.bolna.ai" target="_blank" rel="noopener">Bolna</a>.</li><li>Under Developers → Web widget, allow <strong>127.0.0.1</strong> and only <strong>member_name</strong> and <strong>expiry_date</strong>.</li><li>Set a 180 second limit and low daily cap. Check your free credits first. No automatic top-ups.</li><li>Enter your agent ID and public widget key below. Starting a voice test uses credits.</li></ul>
+<form id="connect"><label>Agent ID<input required id="agent" placeholder="Your Bolna agent ID" autocomplete="off"></label><label>Public widget key<input required id="key" placeholder="pk_…  ·  No private API keys" autocomplete="off"></label>
+<div class="actions"><button class="dark">Use for this tab</button><button id="forget" type="button">Clear</button></div><div class="small" id="connection" role="status"></div></form></div>
+<div class="card panel"><h2>How voice works</h2><ul><li><b>Speech to text</b> · Sarvam Saaras v4 transcribes your voice.</li><li><b>Language model</b> · GPT-5.4 mini uses Priya’s instructions to respond.</li><li><b>Text to speech</b> · Sarvam Bulbul v4 Flash uses Simran, a Hindi-English customer-care voice.</li><li>The included agent template uses these models. Test pronunciation and timing with a headset.</li><li>Audio and test details go to Bolna only when you start a voice session. Bolna may retain call data.</li></ul><a href="/Priya.txt" target="_blank">Open prompt and setup notes ↗</a><div class="small">No phone number, webhook or public server required.</div></div></div>
+<div class="card panel"><h2>Agent instructions</h2><div id="prompts"></div></div></section>
+</main>
+<dialog id="modal"><div class="title"><h2 id="dialogTitle"></h2><button aria-label="Close" id="close">×</button></div><div id="detail"></div></dialog>
+<script type="module" src="/app.mjs"></script></body></html>

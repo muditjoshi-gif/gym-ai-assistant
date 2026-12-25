@@ -1,0 +1,17 @@
+#soundcheck{border-top:1px solid var(--border);padding:12px 22px;background:#f4f8f1}
+#soundcheck meter{width:100%;margin-top:8px}
+#device{flex:1;margin:0;font-size:13px}
+#inputState{color:#214c3f;font-weight:600}
+#guard button{padding:2px 8px;float:right;font-size:12px}
+#guard{padding:7px 0;margin-top:6px}
+#playback{margin-top:10px}
+#scenario{margin-bottom:0}
+#chips div{margin-top:8px;font-weight:600;color:#203f38}
+#detail .pair{align-items:start;border-bottom:1px solid #eee;padding:7px 0}
+#detail .pair b{max-width:68%;overflow-wrap:anywhere}
+#recap button{margin-right:6px}
+#detail h3{margin:14px 0 7px}
+#detail .note{max-height:190px;overflow:auto}
+#recap{max-height:175px;overflow:auto}
+@media(min-width:831px){.voice{padding:18px 22px}#wave{height:77px}.controls{margin-top:14px}.member{padding:16px 22px}.member select{margin-top:5px;padding:8px}.chat{height:clamp(580px,calc(100vh - 219px),760px)}.title{margin:20px 0 17px}}
+@media(max-width:600px){.seg button{padding:9px 5px;font-size:12px;white-space:nowrap}#soundcheck{padding:12px}#scenario{margin-top:7px}.chat{height:570px}#guard{min-height:33px}#detail .pair b{text-align:left;max-width:100%}}
